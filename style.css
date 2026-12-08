@@ -1,12 +1,22 @@
 /* =====================================================================
 
    Organisation :
+    I ) Version desktop
      1. PARTIE COMMUNE   : police, typographie, header, bandeau, main, footer
      2. ACCUEIL          : index.html
      3. LISTE DES SAISONS: listeSaison.html
      4. DÉTAIL SAISON    : saison/saisonUn.html
      5. CRITIQUES ET AVIS: Avis_et_critiques.html
+    II ) Version mobile
+     1. PARTIE COMMUNE   : police, typographie, header, bandeau, main, footer
+     2. ACCUEIL          : index.html
+     3. LISTE DES SAISONS: listeSaison.html
+     4. DÉTAIL SAISON    : saison/saisonUn.html
+     5. CRITIQUES ET AVIS: Avis_et_critiques.html
+   ===================================================================== */
 
+/* =====================================================================
+   I) VERSION DESKTOP
    ===================================================================== */
 
 
@@ -918,3 +928,8 @@ main section.avis article p:last-child {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* =====================================================================
+   II) VERSION MOBILE
+   ===================================================================== */
