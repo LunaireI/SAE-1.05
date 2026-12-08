@@ -566,6 +566,79 @@ main section.explorer-le-site article:hover {
    3. LISTE DES SAISONS (listeSaison.html) :
    ===================================================================== */
 
+.banniere_liste_saisons{
+    display: flex;
+    flex-direction: column;
+    padding: 1em 0 2em 10em;
+    color: aliceblue;
+    background-color: #113f83;
+    border-bottom: solid 4px #6B0000;  
+}
+
+.main_liste_saisons{
+    display: flex;
+    flex-direction: column;
+    padding: 1em 10em 1em 10em;
+    background-color: #6B94D1;
+}
+
+.main_liste_saisons h1{
+    padding-bottom: 5px; 
+    border-bottom: solid 2px #6B0000;
+}
+
+.liste_liste_saisons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 1em;
+}
+.liste_liste_saisons div{
+    border: solid 2px #113f83;
+}
+
+.liste_liste_saisons img{
+    width: 100%;
+    display: block;
+}
+
+.liste_liste_saisons h4, .liste_liste_saisons p{
+    margin: 0.5em;
+}
+
+.liste_liste_saisons h4{
+    font-size: 1.2em;
+}
+
+.note_liste_saison{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+/* TABLEAU */
+.tableau_saisons{
+    border-collapse: collapse;
+    border: solid 2px #113f83;
+    margin-bottom: 2em;
+}
+
+.tableau_saisons th{
+    text-align: left;
+    padding: 0.7em;
+    color: aliceblue;
+    background-color: #113f83;
+}
+
+.tableau_saisons td{
+    padding: 0.7em;
+    border-bottom: solid 1px #113f83;
+}
+
+.tableau_saisons a{
+    text-decoration: none;
+    color: black;
+}
 
 
 /* =====================================================================
