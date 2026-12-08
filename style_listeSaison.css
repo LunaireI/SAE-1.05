@@ -88,7 +88,7 @@ header nav {
 div.top {
     background-color: #113f83;
     color: #dddbff;
-    padding: 2.5em 20%;
+    padding: 2.5em 13%;
     border-bottom: solid 4px #6B0000;
     overflow: auto;
 }
@@ -101,11 +101,11 @@ div.top h1 {
 
 main {
     background-color: #6b94d1;
-    padding: 2em 20% 2em 20%;
+    padding: 2em 10% 2em 10%;
 }
 
 main h1 {
-    margin: 0;
+    margin-left: 40px;
     border-bottom: solid 2px #6B0000;
 }
 
