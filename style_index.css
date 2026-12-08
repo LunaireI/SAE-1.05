@@ -6,7 +6,7 @@
 }
 
 
-@media (width < 1280px) {
+@media (width > 768px) {
 
     body, header, footer {
         margin: 0;
@@ -20,13 +20,13 @@
         font-family: 'Mason', serif;
     }
 
-    h1 { font-size: 3em; }
+    h1 { font-size: 3em;}
 
-    h2 { font-size: 2.5em; }
+    h2 { font-size: 2.5em;}
 
-    h3 { font-size: 2em; }
+    h3 { font-size: 2em;}
 
-    h4 { font-size: 1.5em; }
+    h4 { font-size: 1.5em;}
 
     p {
         line-height: 1.5em;
